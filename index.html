@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Skill Matcher</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Internship Skill Matcher</h1>
+        <p>Find internships that match your skills</p>
+    </header>
+
+    <main>
+        <section class="matcher-card">
+
+            <h2>Enter Your Skills</h2>
+
+            <p class="instruction">
+                Enter your skills separated by commas.
+            </p>
+
+            <textarea
+                id="skillsInput"
+                placeholder="Example: HTML, CSS, JavaScript, Python"
+            ></textarea>
+
+            <button onclick="findInternships()">
+                Find Matching Internships
+            </button>
+
+            <div id="results"></div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Internship Skill Matcher</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
